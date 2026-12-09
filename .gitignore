@@ -3,6 +3,7 @@
 #   - cli-anything-plugin/**
 #   - codex-skill/**
 #   - */agent-harness/**  (under each software dir)
+#   - .claude/hooks/ and .claude/settings.json  (SessionStart hook)
 #   - .gitignore
 # Everything else is ignored.
 # ============================================================
@@ -21,6 +22,10 @@
 !/.pi-extension/
 /.pi-extension/cli-anything/node_modules
 !/.claude-plugin/
+!/.claude/
+/.claude/*
+!/.claude/hooks/
+!/.claude/settings.json
 !/.cursor-plugin/
 !/.github/
 /.github/*
